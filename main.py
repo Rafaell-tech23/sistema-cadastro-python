@@ -19,7 +19,7 @@ while True:
     elif resposta == 2:
         cabecalho('NOVO CADASTRO')
         nome = str(input('Nome: ')).strip()
-        idade = int(input('Idade: '))
+        idade = leia_int('Idade: ')
         cadastrar(ARQ, nome, idade)
     elif resposta == 3:
         cabecalho('Saindo do sistema... Até logo!')
