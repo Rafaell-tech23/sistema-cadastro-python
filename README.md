@@ -38,16 +38,11 @@ sistema-cadastro-python/
 ---
 
 ## ⚙️ Como Executar o Projeto
-
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/Rafaell-tech23/sistema-cadastro-python.git
-```
-2. **Acesse a pasta do projeto:**
-   ```bash
+   git clone [https://github.com/Rafaell-tech23/sistema-cadastro-python.git](https://github.com/Rafaell-tech23/sistema-cadastro-python.git)
    cd sistema-cadastro-python
-   python3 main.py
-```
+python3 main.py
 
 👨‍💻 Autor
 Desenvolvido por Carlos Rafael Gomes de Souza
