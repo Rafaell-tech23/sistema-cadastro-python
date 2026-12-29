@@ -1,6 +1,6 @@
 from time import sleep
 from sistema.interface import cabecalho, leia_int, menu
-from sistema.arquivo import arquivo_existe, criar_arquivo, ler_arquivo, cadastrar
+from sistema.arquivo import arquivo_existe, criar_arquivo, ler_arquivo, cadastrar, apagar_pessoa
 
 ARQ = 'dados.txt'
 
@@ -11,6 +11,7 @@ while True:
     resposta = menu([
         'Ver pessoas cadastradas',
         'Cadastrar nova pessoa',
+        'Apagar pessoa',
         'Sair do Sistema'
     ])
 
@@ -22,6 +23,8 @@ while True:
         idade = leia_int('Idade: ')
         cadastrar(ARQ, nome, idade)
     elif resposta == 3:
+        apagar_pessoa(ARQ)
+    elif resposta == 4:
         cabecalho('Saindo do sistema... Até logo!')
         break
     else:
